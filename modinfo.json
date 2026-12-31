@@ -5,8 +5,8 @@
   "description": "Increases the delay on arrival at a new planet before orbital transports can be moved. The purpose of this is to make it harder for players to engage in Commander hopping to artificially extend the game and avoid a loss. Works with Legion Expansion.",
   "author": "Quitch",
   "version": "dev",
-  "build": "110069",
-  "date": "2018/09/29",
+  "build": "124763",
+  "date": "2026/12/31",
   "signature": " ",
   "forum": "https://forums.planetaryannihilation.com/threads/server-delayed-orbital-transports.73160/",
   "category": [

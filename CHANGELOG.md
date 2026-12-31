@@ -1,6 +1,6 @@
 # CHANGELOG
 
-#### Unreleased
+#### 1.1 - 2026-12-31
 
  - Astraeus can be built again
  - Astraeus stats match the base game again, except for the 12 second delay
