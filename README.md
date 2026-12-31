@@ -6,10 +6,6 @@ Increases the orbital cooldown on orbital transports to 12 seconds. This means y
 
 You should download and install this mod via the Planetary Annihilation TITANS in-game Community Mod Manager. You will need to [enable Community Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1417396826).
 
-# TRANSLATIONS
-
-Please help [translate Delayed Orbital Transports](https://poeditor.com/join/project/PkU663VrIf) to your local language.
-
 # LICENSE
 
 This mod is licensed under the [MIT License](LICENSE), with two exceptions. The MIT License does not apply to these files:
