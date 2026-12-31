@@ -1,6 +1,6 @@
 {
   "display_name": "!LOC:Chariot",
-  "description": "!LOC:Orbital lander- Interplanetary transportation carrier.",
+  "description": "!LOC:Interplanetary Transport - Moves land and air units between planets.",
   "TEMP_texelinfo": 23.9658,
   "attachable": {
     "offsets": {
@@ -34,6 +34,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 3.0,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
     }
   },
   "fx_offsets": [
@@ -118,7 +123,6 @@
       "type": "idle"
     }
   ],
-  "gravwell_velocity_multiplier": 5.0,
   "max_health": 150,
   "mesh_bounds": [
     30,
@@ -136,8 +140,8 @@
   },
   "navigation": {
     "acceleration": 25,
-    "brake": 25,
-    "move_speed": 25,
+    "brake": 30,
+    "move_speed": 50,
     "turn_speed": 360,
     "vertical_speed": 200
   },
@@ -172,7 +176,6 @@
   "selection_icon": {
     "diameter": -39
   },
-  "system_velocity_multiplier": 10.0,
   "transporter": {
     "capacity": 1,
     "transportable_attach_offset": "head",
@@ -185,11 +188,12 @@
     "UNITTYPE_Transport",
     "UNITTYPE_Basic",
     "UNITTYPE_FactoryBuild",
-    "UNITTYPE_Custom1"
+    "UNITTYPE_Custom1",
+    "UNITTYPE_Interplanetary"
   ],
   "usable": true,
   "useable": {
-    "range": 10,
+    "range": 4084,
     "type": "transport"
   }
 }
