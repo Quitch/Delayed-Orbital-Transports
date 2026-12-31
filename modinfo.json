@@ -8,12 +8,13 @@
   "build": "124763",
   "date": "2026/12/31",
   "signature": " ",
-  "forum": "https://forums.planetaryannihilation.com/threads/server-delayed-orbital-transports.73160/",
+  "forum": "https://github.com/Quitch/Delayed-Orbital-Transports/discussions",
   "category": [
     "gameplay",
     "titans"
   ],
   "icon": "https://i.imgur.com/ftL6UMm.png",
   "priority": 95,
-  "titansOnly": true
+  "titansOnly": true,
+  "dependencies": ["com.pa.quitch.mod-changelogs"]
 }
